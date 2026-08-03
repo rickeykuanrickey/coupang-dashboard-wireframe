@@ -1,2 +1,459 @@
-PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9InpoLVRXIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9IlVURi04Ij4KPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAiPgo8dGl0bGU+6YW35r6O5buj5ZGK5YiG5r2kIERhc2hib2FyZCDigJQgUGhhc2UgMyBXaXJlZnJhbWU8L3RpdGxlPgo8c3R5bGU+CiAgKiB7IGJveC1zaXppbmc6IGJvcmRlci1ib3g7IG1hcmdpbjogMDsgcGFkZGluZzogMDsgfQogIGJvZHkgeyBmb250LWZhbWlseTogLWFwcGxlLXN5c3RlbSwgJ05vdG8gU2FucyBUQycsICdTZWdvZSBVSScsIHNhbnMtc2VyaWY7IGJhY2tncm91bmQ6ICNmNWY2ZmE7IGNvbG9yOiAjMWExYTJlOyBmb250LXNpemU6IDE0cHg7IH0KCiAgLyog4pSA4pSA4pSAIEhlYWRlciDilIDilIDilIAgKi8KICAuaGVhZGVyIHsKICAgIGJhY2tncm91bmQ6ICNmZmY7CiAgICBib3JkZXItYm90dG9tOiAxcHggc29saWQgI2U0ZTdlZjsKICAgIHBhZGRpbmc6IDAgMjRweDsKICAgIGRpc3BsYXk6IGZsZXg7CiAgICBhbGlnbi1pdGVtczogY2VudGVyOwogICAgaGVpZ2h0OiA1MnB4OwogICAgZ2FwOiAxNHB4OwogIH0KICAubG9nbyB7IGJhY2tncm91bmQ6ICNlNjM5NTA7IGNvbG9yOiAjZmZmOyBmb250LXdlaWdodDogODAwOyBmb250LXNpemU6IDEycHg7IHBhZGRpbmc6IDRweCAxMHB4OyBib3JkZXItcmFkaXVzOiA0cHg7IGxldHRlci1zcGFjaW5nOiAxcHg7IH0KICAuaGVhZGVyLXRpdGxlIHsgZm9udC1zaXplOiAxNXB4OyBmb250LXdlaWdodDogNzAwOyB9CiAgLmhlYWRlci1zZXAgeyB3aWR0aDogMXB4OyBoZWlnaHQ6IDE4cHg7IGJhY2tncm91bmQ6ICNlNGU3ZWY7IH0KICAuaGVhZGVyLXN1YiB7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6ICM5YmEzYjg7IH0KICAuYWR4LWJhZGdlIHsKICAgIG1hcmdpbi1sZWZ0OiBhdXRvOwogICAgYmFja2dyb3VuZDogI2ZlZjNjNzsgY29sb3I6ICM5MjQwMGU7CiAgICBmb250LXNpemU6IDExcHg7IGZvbnQtd2VpZ2h0OiA3MDA7CiAgICBwYWRkaW5nOiAzcHggMTBweDsgYm9yZGVyLXJhZGl1czogMjBweDsKICAgIGJvcmRlcjogMXB4IHNvbGlkICNmZGU2OGE7CiAgICBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDVweDsKICB9CiAgLmFkeC1iYWRnZTo6YmVmb3JlIHsgY29udGVudDogJyc7IGRpc3BsYXk6IGlubGluZS1ibG9jazsgd2lkdGg6IDdweDsgaGVpZ2h0OiA3cHg7IGJvcmRlci1yYWRpdXM6IDUwJTsgYmFja2dyb3VuZDogI2Y1OWUwYjsgfQoKICAvKiDilIDilIDilIAgQ29udHJvbCBCYXIg4pSA4pSA4pSAICovCiAgLmNvbnRyb2wtYmFyIHsKICAgIGJhY2tncm91bmQ6ICNmZmY7CiAgICBib3JkZXItYm90dG9tOiAycHggc29saWQgI2U0ZTdlZjsKICAgIHBhZGRpbmc6IDEwcHggMjRweDsKICAgIGRpc3BsYXk6IGZsZXg7CiAgICBhbGlnbi1pdGVtczogY2VudGVyOwogICAgZ2FwOiA4cHg7CiAgICBmbGV4LXdyYXA6IHdyYXA7CiAgfQogIC5jdHJsLWdyb3VwIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsgZ2FwOiA2cHg7IH0KICAuY3RybC1sYWJlbCB7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6ICM2YjcyODA7IHdoaXRlLXNwYWNlOiBub3dyYXA7IH0KICAuY3RybC1zZWxlY3QsIC5jdHJsLWlucHV0IHsKICAgIGJvcmRlcjogMXB4IHNvbGlkICNkMWQ1ZGI7IGJvcmRlci1yYWRpdXM6IDZweDsKICAgIHBhZGRpbmc6IDZweCAxMHB4OyBmb250LXNpemU6IDEzcHg7CiAgICBiYWNrZ3JvdW5kOiAjZmZmOyBjb2xvcjogIzM3NDE1MTsgY3Vyc29yOiBwb2ludGVyOyBoZWlnaHQ6IDMycHg7CiAgfQogIC5jdHJsLWRhdGUtaGludCB7CiAgICBmb250LXNpemU6IDExcHg7IGNvbG9yOiAjNmI3MjgwOwogICAgYmFja2dyb3VuZDogI2YzZjRmNjsgYm9yZGVyLXJhZGl1czogNHB4OyBwYWRkaW5nOiAycHggN3B4OyB3aGl0ZS1zcGFjZTogbm93cmFwOwogIH0KICAuY3RybC1zZXAgeyB3aWR0aDogMXB4OyBoZWlnaHQ6IDIycHg7IGJhY2tncm91bmQ6ICNlNGU3ZWY7IGZsZXgtc2hyaW5rOiAwOyB9CiAgLmJ0biB7IGJvcmRlcjogbm9uZTsgYm9yZGVyLXJhZGl1czogNnB4OyBwYWRkaW5nOiAwIDE2cHg7IGZvbnQtc2l6ZTogMTNweDsgZm9udC13ZWlnaHQ6IDYwMDsgY3Vyc29yOiBwb2ludGVyOyBoZWlnaHQ6IDMycHg7IHdoaXRlLXNwYWNlOiBub3dyYXA7IH0KICAuYnRuLXByaW1hcnkgeyBiYWNrZ3JvdW5kOiAjZTYzOTUwOyBjb2xvcjogI2ZmZjsgfQogIC5idG4tZ2hvc3QgeyBiYWNrZ3JvdW5kOiAjZjNmNGY2OyBjb2xvcjogIzM3NDE1MTsgYm9yZGVyOiAxcHggc29saWQgI2QxZDVkYjsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsgZ2FwOiA1cHg7IH0KICAuc3BhY2VyIHsgZmxleDogMTsgfQoKICAvKiDilIDilIDilIAgTWFpbiDilIDilIDilIAgKi8KICAubWFpbiB7IHBhZGRpbmc6IDIwcHggMjRweDsgZGlzcGxheTogZmxleDsgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsgZ2FwOiAxOHB4OyB9CgogIC8qIOKUgOKUgOKUgCBDYXJkIOKUgOKUgOKUgCAqLwogIC5jYXJkIHsgYmFja2dyb3VuZDogI2ZmZjsgYm9yZGVyLXJhZGl1czogMTBweDsgYm9yZGVyOiAxcHggc29saWQgI2U0ZTdlZjsgcGFkZGluZzogMjBweDsgfQogIC5jYXJkLWhlYWQgeyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogYmFzZWxpbmU7IGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsgbWFyZ2luLWJvdHRvbTogMTZweDsgfQogIC5jYXJkLXRpdGxlIHsgZm9udC1zaXplOiAxN3B4OyBmb250LXdlaWdodDogODAwOyBjb2xvcjogIzExMTsgfQogIC5jYXJkLW1ldGEgeyBmb250LXNpemU6IDEycHg7IGNvbG9yOiAjOWJhM2I4OyB9CgogIC8qIOKUgOKUgOKUgCBTZWN0aW9uIGRpdmlkZXIgaW5zaWRlIGNhcmQg4pSA4pSA4pSAICovCiAgLnNlY3Rpb24tdGl0bGUgeyBmb250LXNpemU6IDEzcHg7IGZvbnQtd2VpZ2h0OiA3MDA7IGNvbG9yOiAjMzc0MTUxOyBtYXJnaW4tYm90dG9tOiAxMnB4OyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDhweDsgfQogIC5hcGktdGFnIHsgZm9udC1zaXplOiAxMHB4OyBjb2xvcjogIzZiNzI4MDsgYmFja2dyb3VuZDogI2YzZjRmNjsgYm9yZGVyLXJhZGl1czogNHB4OyBwYWRkaW5nOiAycHggN3B4OyBmb250LXdlaWdodDogNDAwOyB9CiAgLmRhdGUtbGltaXQtdGFnIHsgZm9udC1zaXplOiAxMHB4OyBiYWNrZ3JvdW5kOiAjZmVmM2M3OyBjb2xvcjogIzkyNDAwZTsgYm9yZGVyLXJhZGl1czogNHB4OyBwYWRkaW5nOiAycHggN3B4OyBmb250LXdlaWdodDogNjAwOyB9CiAgLmdldC1iYWRnZSB7IGZvbnQtc2l6ZTogMTBweDsgYmFja2dyb3VuZDogI2RjZmNlNzsgY29sb3I6ICMxNjY1MzQ7IGJvcmRlci1yYWRpdXM6IDRweDsgcGFkZGluZzogMnB4IDZweDsgZm9udC13ZWlnaHQ6IDcwMDsgbGV0dGVyLXNwYWNpbmc6IDAuM3B4OyB9CgogIC8qIOKUgOKUgOKUgCBLUEkgU3RyaXAg4pSA4pSA4pSAICovCiAgLmtwaS1zdHJpcCB7IGRpc3BsYXk6IGZsZXg7IGJvcmRlcjogMXB4IHNvbGlkICNlNGU3ZWY7IGJvcmRlci1yYWRpdXM6IDhweDsgb3ZlcmZsb3c6IGhpZGRlbjsgbWFyZ2luLWJvdHRvbTogMThweDsgfQogIC5rcGktaXRlbSB7IGZsZXg6IDE7IHBhZGRpbmc6IDE0cHggMTZweDsgYm9yZGVyLXJpZ2h0OiAxcHggc29saWQgI2U0ZTdlZjsgfQogIC5rcGktaXRlbTpsYXN0LWNoaWxkIHsgYm9yZGVyLXJpZ2h0OiBub25lOyB9CiAgLmtwaS1sYWJlbCB7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6ICM2YjcyODA7IG1hcmdpbi1ib3R0b206IDVweDsgfQogIC5rcGktdmFsdWUgeyBmb250LXNpemU6IDIycHg7IGZvbnQtd2VpZ2h0OiA3MDA7IGNvbG9yOiAjMTExOyB9CiAgLmtwaS1zcmMgICB7IGZvbnQtc2l6ZTogMTBweDsgY29sb3I6ICNjNGM5ZDQ7IG1hcmdpbi10b3A6IDNweDsgfQogIC5rcGktY2FsYyAgeyBmb250LXNpemU6IDEwcHg7IGNvbG9yOiAjZjU5ZTBiOyBtYXJnaW4tdG9wOiAzcHg7IH0KCiAgLyog4pSA4pSA4pSAIERheS9Nb250aCB0YWJzIOKUgOKUgOKUgCAqLwogIC5wZXJpb2QtdGFicyB7IGRpc3BsYXk6IGZsZXg7IGJvcmRlci1ib3R0b206IDFweCBzb2xpZCAjZTRlN2VmOyBtYXJnaW4tYm90dG9tOiAxNHB4OyB9CiAgLnB0YWIgeyBwYWRkaW5nOiA3cHggMThweDsgZm9udC1zaXplOiAxM3B4OyBmb250LXdlaWdodDogNTAwOyBjb2xvcjogIzZiNzI4MDsgY3Vyc29yOiBwb2ludGVyOyBib3JkZXItYm90dG9tOiAycHggc29saWQgdHJhbnNwYXJlbnQ7IG1hcmdpbi1ib3R0b206IC0xcHg7IH0KICAucHRhYi5hY3RpdmUgeyBjb2xvcjogIzFhMWEyZTsgYm9yZGVyLWJvdHRvbS1jb2xvcjogIzFhMWEyZTsgZm9udC13ZWlnaHQ6IDcwMDsgfQoKICAvKiDilIDilIDilIAgQ2hhcnQg4pSA4pSA4pSAICovCiAgLmNoYXJ0LWNvbnRyb2xzIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOyBtYXJnaW4tYm90dG9tOiA4cHg7IH0KICAubGVnZW5kIHsgZGlzcGxheTogZmxleDsgZ2FwOiAxNHB4OyB9CiAgLmxlZ2VuZC1pdGVtIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsgZ2FwOiA1cHg7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6ICMzNzQxNTE7IH0KICAubGVnZW5kLWxpbmUgeyB3aWR0aDogMjBweDsgaGVpZ2h0OiAyLjVweDsgYm9yZGVyLXJhZGl1czogMnB4OyB9CiAgLm1ldHJpYy1zZWxzIHsgZGlzcGxheTogZmxleDsgZ2FwOiA4cHg7IH0KICAubWV0cmljLXNlbCB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGdhcDogNXB4OyBmb250LXNpemU6IDEycHg7IGNvbG9yOiAjNmI3MjgwOyB9CiAgLm1ldHJpYy1iYWRnZSB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGdhcDogNXB4OyBib3JkZXI6IDFweCBzb2xpZCAjZDFkNWRiOyBib3JkZXItcmFkaXVzOiA2cHg7IHBhZGRpbmc6IDNweCA5cHg7IGZvbnQtc2l6ZTogMTJweDsgZm9udC13ZWlnaHQ6IDUwMDsgY3Vyc29yOiBwb2ludGVyOyBiYWNrZ3JvdW5kOiAjZmFmYWZhOyBjb2xvcjogIzM3NDE1MTsgfQogIC5tZXRyaWMtZG90IHsgd2lkdGg6IDlweDsgaGVpZ2h0OiA5cHg7IGJvcmRlci1yYWRpdXM6IDUwJTsgZmxleC1zaHJpbms6IDA7IH0KICAubWV0cmljLWRyb3Bkb3duIHsKICAgIGRpc3BsYXk6IG5vbmU7CiAgICBwb3NpdGlvbjogYWJzb2x1dGU7IHRvcDogY2FsYygxMDAlICsgNHB4KTsgcmlnaHQ6IDA7CiAgICBiYWNrZ3JvdW5kOiAjZmZmOyBib3JkZXI6IDFweCBzb2xpZCAjZTRlN2VmOyBib3JkZXItcmFkaXVzOiA4cHg7CiAgICBib3gtc2hhZG93OiAwIDRweCAxNnB4IHJnYmEoMCwwLDAsMC4xMCk7CiAgICBtaW4td2lkdGg6IDE1MHB4OyB6LWluZGV4OiAxMDA7IG92ZXJmbG93OiBoaWRkZW47CiAgfQogIGRpdjpob3ZlciA+IC5tZXRyaWMtZHJvcGRvd24geyBkaXNwbGF5OiBibG9jazsgfQogIC5tZXRyaWMtb3B0aW9uIHsKICAgIGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGdhcDogOHB4OwogICAgcGFkZGluZzogOHB4IDEycHg7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6ICMzNzQxNTE7IGN1cnNvcjogcG9pbnRlcjsKICB9CiAgLm1ldHJpYy1vcHRpb246aG92ZXIgeyBiYWNrZ3JvdW5kOiAjZjVmNmZhOyB9CiAgLm1ldHJpYy1vcHRpb24uc2VsZWN0ZWQgeyBiYWNrZ3JvdW5kOiAjZWZmNmZmOyBjb2xvcjogIzFlNDBhZjsgZm9udC13ZWlnaHQ6IDYwMDsgfQogIC5jaGFydC13cmFwIHsgcG9zaXRpb246IHJlbGF0aXZlOyBoZWlnaHQ6IDIyMHB4OyB9CgogIC8qIOKUgOKUgOKUgCBILXJ1bGUg4pSA4pSA4pSAICovCiAgLmhyIHsgYm9yZGVyOiBub25lOyBib3JkZXItdG9wOiAxcHggc29saWQgI2YwZjJmNTsgbWFyZ2luOiAyMHB4IDA7IH0KCiAgLyog4pSA4pSA4pSAIFRhYmxlIOKUgOKUgOKUgCAqLwogIC50YWJsZS13cmFwIHsgb3ZlcmZsb3cteDogYXV0bzsgfQogIHRhYmxlIHsgd2lkdGg6IDEwMCU7IGJvcmRlci1jb2xsYXBzZTogY29sbGFwc2U7IGZvbnQtc2l6ZTogMTIuNXB4OyB9CiAgdGhlYWQgdHIgeyBib3JkZXItYm90dG9tOiAycHggc29saWQgI2YwZjJmNTsgfQogIHRoIHsgdGV4dC1hbGlnbjogbGVmdDsgcGFkZGluZzogOXB4IDEycHg7IGZvbnQtc2l6ZTogMTFweDsgY29sb3I6ICM2YjcyODA7IGZvbnQtd2VpZ2h0OiA2MDA7IHdoaXRlLXNwYWNlOiBub3dyYXA7IGJhY2tncm91bmQ6ICNmYWZhZmE7IH0KICB0aC5udW0geyB0ZXh0LWFsaWduOiByaWdodDsgfQogIHRkIHsgcGFkZGluZzogOXB4IDEycHg7IGNvbG9yOiAjMzc0MTUxOyBib3JkZXItYm90dG9tOiAxcHggc29saWQgI2Y1ZjZmYTsgd2hpdGUtc3BhY2U6IG5vd3JhcDsgfQogIHRkLm51bSB7IHRleHQtYWxpZ246IHJpZ2h0OyBmb250LXZhcmlhbnQtbnVtZXJpYzogdGFidWxhci1udW1zOyB9CiAgdHI6bGFzdC1jaGlsZCB0ZCB7IGJvcmRlci1ib3R0b206IG5vbmU7IH0KICB0cjpob3ZlciB0ZCB7IGJhY2tncm91bmQ6ICNmYWZiZmY7IH0KICB0Zm9vdCB0ZCB7IGJhY2tncm91bmQ6ICNmOWZhZmI7IGZvbnQtd2VpZ2h0OiA3MDA7IHBhZGRpbmc6IDlweCAxMnB4OyB9CiAgLnRhZyB7IGRpc3BsYXk6IGlubGluZS1ibG9jazsgcGFkZGluZzogMnB4IDhweDsgYm9yZGVyLXJhZGl1czogMTBweDsgZm9udC1zaXplOiAxMXB4OyBmb250LXdlaWdodDogNjAwOyB9CiAgLnRhZy1ibHVlICB7IGJhY2tncm91bmQ6ICNkYmVhZmU7IGNvbG9yOiAjMWU0MGFmOyB9CiAgLnRhZy1ncmVlbiB7IGJhY2tncm91bmQ6ICNkY2ZjZTc7IGNvbG9yOiAjMTY2NTM0OyB9CiAgLnRhZy1ncmF5ICB7IGJhY2tncm91bmQ6ICNmM2Y0ZjY7IGNvbG9yOiAjNmI3MjgwOyB9CgogIC8qIOKUgOKUgOKUgCBOb3RlIOKUgOKUgOKUgCAqLwogIC5ub3RlIHsgZm9udC1zaXplOiAxMXB4OyBjb2xvcjogIzkyNDAwZTsgYmFja2dyb3VuZDogI2ZmZmJlYjsgYm9yZGVyOiAxcHggZGFzaGVkICNmNTllMGI7IGJvcmRlci1yYWRpdXM6IDZweDsgcGFkZGluZzogNXB4IDExcHg7IGRpc3BsYXk6IGlubGluZS1mbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDVweDsgfQoKICAvKiDilIDilIDilIAgV2F0ZXJtYXJrIOKUgOKUgOKUgCAqLwogIC53Zi10YWcgeyBwb3NpdGlvbjogZml4ZWQ7IGJvdHRvbTogMTJweDsgcmlnaHQ6IDE2cHg7IGJhY2tncm91bmQ6IHJnYmEoMCwwLDAsMC41KTsgY29sb3I6ICNmZmY7IGZvbnQtc2l6ZTogMTFweDsgcGFkZGluZzogM3B4IDEwcHg7IGJvcmRlci1yYWRpdXM6IDIwcHg7IHBvaW50ZXItZXZlbnRzOiBub25lOyB9Cjwvc3R5bGU+CjwvaGVhZD4KPGJvZHk+Cgo8IS0tIOKUgOKUgCBIZWFkZXIg4pSA4pSAIC0tPgo8ZGl2IGNsYXNzPSJoZWFkZXIiPgogIDxkaXYgY2xhc3M9ImxvZ28iPumFt+a+jjwvZGl2PgogIDxkaXYgY2xhc3M9ImhlYWRlci10aXRsZSI+5buj5ZGK5YiG5r2kIERhc2hib2FyZDwvZGl2PgogIDxkaXYgY2xhc3M9ImhlYWRlci1zZXAiPjwvZGl2PgogIDxkaXYgY2xhc3M9ImhlYWRlci1zdWIiPlROTCDDlyBDb3VwYW5nIFBhcnRuZXJzIOKAlCBQaGFzZSAzPC9kaXY+CiAgPGRpdiBjbGFzcz0iYWR4LWJhZGdlIj7kvobmupDpgY7mv77vvJpzdWJQYXJhbS5hZHg8L2Rpdj4KPC9kaXY+Cgo8IS0tIOKUgOKUgCBDb250cm9sIEJhciDilIDilIAgLS0+CjxkaXYgY2xhc3M9ImNvbnRyb2wtYmFyIj4KCiAgPCEtLSDmmYLplpPnr4TlnI0gLS0+CiAgPGRpdiBjbGFzcz0iY3RybC1ncm91cCI+CiAgICA8c3BhbiBjbGFzcz0iY3RybC1sYWJlbCI+5pmC6ZaT56+E5ZyNPC9zcGFuPgogICAgPGlucHV0IGNsYXNzPSJjdHJsLWlucHV0IiB0eXBlPSJ0ZXh0IiB2YWx1ZT0iMjAyNi4wNy4wMSIgc3R5bGU9IndpZHRoOjEwNnB4Ii8+CiAgICA8c3BhbiBzdHlsZT0iY29sb3I6IzliYTNiODtmb250LXNpemU6MTJweDsiPuKAlDwvc3Bhbj4KICAgIDxpbnB1dCBjbGFzcz0iY3RybC1pbnB1dCIgdHlwZT0idGV4dCIgdmFsdWU9IjIwMjYuMDcuMzEiIHN0eWxlPSJ3aWR0aDoxMDZweCIvPgogICAgPHNwYW4gY2xhc3M9ImN0cmwtZGF0ZS1oaW50Ij7llq7mrKHmn6XoqaIg4omkIDMwIOWkqTwvc3Bhbj4KICA8L2Rpdj4KCiAgPGRpdiBjbGFzcz0iY3RybC1zZXAiPjwvZGl2PgoKICA8IS0tIFN1YiBJRCAtLT4KICA8ZGl2IGNsYXNzPSJjdHJsLWdyb3VwIj4KICAgIDxzcGFuIGNsYXNzPSJjdHJsLWxhYmVsIj5TdWIgaWQ8L3NwYW4+CiAgICA8c2VsZWN0IGNsYXNzPSJjdHJsLXNlbGVjdCIgc3R5bGU9IndpZHRoOjEzMHB4Ij4KICAgICAgPG9wdGlvbj7poJDoqK3vvIjlhajpg6jvvIk8L29wdGlvbj4KICAgICAgPG9wdGlvbj50bmwtMDAxPC9vcHRpb24+CiAgICAgIDxvcHRpb24+dG5sLTAwMjwvb3B0aW9uPgogICAgPC9zZWxlY3Q+CiAgPC9kaXY+CgogIDxkaXYgY2xhc3M9ImN0cmwtc2VwIj48L2Rpdj4KCiAgPCEtLSBjbWlkIC0tPgogIDxkaXYgY2xhc3M9ImN0cmwtZ3JvdXAiPgogICAgPHNwYW4gY2xhc3M9ImN0cmwtbGFiZWwiPmNtaWQ8L3NwYW4+CiAgICA8c2VsZWN0IGNsYXNzPSJjdHJsLXNlbGVjdCIgc3R5bGU9IndpZHRoOjEyMHB4Ij4KICAgICAgPG9wdGlvbj7lhajpg6g8L29wdGlvbj4KICAgICAgPG9wdGlvbj5jbS0wMDE8L29wdGlvbj4KICAgICAgPG9wdGlvbj5jbS0wMDI8L29wdGlvbj4KICAgIDwvc2VsZWN0PgogIDwvZGl2PgoKICA8IS0tIG1taWQgLS0+CiAgPGRpdiBjbGFzcz0iY3RybC1ncm91cCI+CiAgICA8c3BhbiBjbGFzcz0iY3RybC1sYWJlbCI+bW1pZDwvc3Bhbj4KICAgIDxzZWxlY3QgY2xhc3M9ImN0cmwtc2VsZWN0IiBzdHlsZT0id2lkdGg6MTIwcHgiPgogICAgICA8b3B0aW9uPuWFqOmDqDwvb3B0aW9uPgogICAgICA8b3B0aW9uPm1tLTAwMTwvb3B0aW9uPgogICAgICA8b3B0aW9uPm1tLTAwMjwvb3B0aW9uPgogICAgPC9zZWxlY3Q+CiAgPC9kaXY+CgogIDxidXR0b24gY2xhc3M9ImJ0biBidG4tcHJpbWFyeSI+5p+l6KmiPC9idXR0b24+CgogIDxkaXYgY2xhc3M9InNwYWNlciI+PC9kaXY+CgogIDxidXR0b24gY2xhc3M9ImJ0biBidG4tZ2hvc3QiPgogICAgPHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiI+CiAgICAgIDxwYXRoIGQ9Ik04IDJ2OE01IDdsMyAzIDMtM00yIDExdjJhMSAxIDAgMDAxIDFoMTBhMSAxIDAgMDAxLTF2LTIiLz4KICAgIDwvc3ZnPgogICAg5LiL6LyJIENTVgogIDwvYnV0dG9uPgoKPC9kaXY+Cgo8IS0tIOKUgOKUgCBNYWluIOKUgOKUgCAtLT4KPGRpdiBjbGFzcz0ibWFpbiI+CgogIDwhLS0g4pWQ4pWQ4pWQ4pWQIOaVtOmrlOi2qOWLoiDilZDilZDilZDilZAgLS0+CiAgPGRpdiBjbGFzcz0iY2FyZCI+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWhlYWQiPgogICAgICA8ZGl2PgogICAgICAgIDxzcGFuIGNsYXNzPSJjYXJkLXRpdGxlIj7mlbTpq5Totqjli6I8L3NwYW4+CiAgICAgICAgPHNwYW4gc3R5bGU9ImZvbnQtc2l6ZToxM3B4O2NvbG9yOiM5YmEzYjg7bWFyZ2luLWxlZnQ6OHB4OyI+5YWo5aSp6LOH5paZ5Zyo5LiL5Y2INOm7nuW3puWPs+WPjeaYoOOAgjwvc3Bhbj4KICAgICAgPC9kaXY+CiAgICAgIDxzcGFuIGNsYXNzPSJjYXJkLW1ldGEiPuacgO
-W+jOabtOaWsO+8mjIwMjYvMDgvMDPjgIBTdWIgaWTvvJrpoJDoqK3vvIjlhajpg6jvvInjgIBjbWlk77ya5YWo6YOo44CAbW1pZO+8muWFqOmDqDwvc3Bhbj4KICAgIDwvZGl2PgogICAgPCEtLSBBUEkgYmFkZ2VzIC0tPgogICAgPGRpdiBzdHlsZT0iZGlzcGxheTpmbGV4O2ZsZXgtd3JhcDp3cmFwO2dhcDo2cHg7bWFyZ2luLWJvdHRvbToxNHB4OyI+CiAgICAgIDxzcGFuIGNsYXNzPSJnZXQtYmFkZ2UiPkdFVDwvc3Bhbj48c3BhbiBjbGFzcz0iYXBpLXRhZyI+L3JlcG9ydHMvY2xpY2tzPC9zcGFuPgogICAgICA8c3BhbiBjbGFzcz0iZ2V0LWJhZGdlIj5HRVQ8L3NwYW4+PHNwYW4gY2xhc3M9ImFwaS10YWciPi9yZXBvcnRzL29yZGVyczwvc3Bhbj4KICAgICAgPHNwYW4gY2xhc3M9ImdldC1iYWRnZSI+R0VUPC9zcGFuPjxzcGFuIGNsYXNzPSJhcGktdGFnIj4vcmVwb3J0cy9jYW5jZWxzPC9zcGFuPgogICAgICA8c3BhbiBjbGFzcz0iZ2V0LWJhZGdlIj5HRVQ8L3NwYW4+PHNwYW4gY2xhc3M9ImFwaS10YWciPi9yZXBvcnRzL2NvbW1pc3Npb248L3NwYW4+CiAgICAgIDxzcGFuIGNsYXNzPSJkYXRlLWxpbWl0LXRhZyI+5Zau5qyh5p+l6KmiIOKJpCAzMCDlpKk8L3NwYW4+CiAgICA8L2Rpdj4KCiAgICA8IS0tIOavj+aXpSAvIOavj+aciCB0YWIgLS0+CiAgICA8ZGl2IGNsYXNzPSJwZXJpb2QtdGFicyI+CiAgICAgIDxkaXYgY2xhc3M9InB0YWIgYWN0aXZlIj7mr4/ml6Xotqjli6I8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0icHRhYiI+5q+P5pyI6Lao5YuiPC9kaXY+CiAgICA8L2Rpdj4KCiAgICA8IS0tIEtQSSBTdHJpcCAtLT4KICAgIDxkaXYgY2xhc3M9ImtwaS1zdHJpcCI+CiAgICAgIDxkaXYgY2xhc3M9ImtwaS1pdGVtIj4KICAgICAgICA8ZGl2IGNsYXNzPSJrcGktbGFiZWwiPum7nuaTiuaVuDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImtwaS12YWx1ZSI+OTcsNTIwPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0ia3BpLXNyYyI+Y2xpY2tzPC9kaXY+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJrcGktaXRlbSI+CiAgICAgICAgPGRpdiBjbGFzcz0ia3BpLWxhYmVsIj7oqILllq7mlbg8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJrcGktdmFsdWUiPjMsMjg0PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0ia3BpLXNyYyI+b3JkZXI8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImtwaS1pdGVtIj4KICAgICAgICA8ZGl2IGNsYXNzPSJrcGktbGFiZWwiPuioguWWrumHkemhjTwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImtwaS12YWx1ZSI+JDEsMjg0LDAwMDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImtwaS1zcmMiPmdtdjwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0ia3BpLWl0ZW0iPgogICAgICAgIDxkaXYgY2xhc3M9ImtwaS1sYWJlbCI+6aCQ5Lyw5YiG5r2kPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0ia3BpLXZhbHVlIj4kMzgsNTIwPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0ia3BpLXNyYyI+Y29tbWlzc2lvbjwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0ia3BpLWl0ZW0iPgogICAgICAgIDxkaXYgY2xhc3M9ImtwaS1sYWJlbCI+5Y+W5raI6KiC5Zau5pW4PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0ia3BpLXZhbHVlIj40MjM8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJrcGktc3JjIj5jYW5jZWw8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImtwaS1pdGVtIiBzdHlsZT0iYmFja2dyb3VuZDojZmZmYmViOyI+CiAgICAgICAgPGRpdiBjbGFzcz0ia3BpLWxhYmVsIj7ovYnmj5vnjoc8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJrcGktdmFsdWUiIHN0eWxlPSJjb2xvcjojYjQ1MzA5OyI+My4zNyU8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJrcGktY2FsYyI+6KiC5Zau5pW4IMO3IOm7nuaTiuaVuO+8iOioiOeul+WAvO+8iTwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgoKICAgIDwhLS0g5ZyW6KGo5o6n5Yi2IC0tPgogICAgPGRpdiBjbGFzcz0iY2hhcnQtY29udHJvbHMiPgogICAgICA8ZGl2IGNsYXNzPSJsZWdlbmQiPgogICAgICAgIDxkaXYgY2xhc3M9ImxlZ2VuZC1pdGVtIj48ZGl2IGNsYXNzPSJsZWdlbmQtbGluZSIgc3R5bGU9ImJhY2tncm91bmQ6IzIyYzU1ZTsiPjwvZGl2Pum7nuaTiuaVuDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImxlZ2VuZC1pdGVtIj48ZGl2IGNsYXNzPSJsZWdlbmQtbGluZSIgc3R5bGU9ImJhY2tncm91bmQ6IzdjM2FlZDsiPjwvZGl2PumgkOS8sOWIhua9pDwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0ibWV0cmljLXNlbHMiPgogICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1zZWwiPgogICAgICAgICAgPHNwYW4+5oyH5qiZMe+8mjwvc3Bhbj4KICAgICAgICAgIDxkaXYgc3R5bGU9InBvc2l0aW9uOnJlbGF0aXZlO2Rpc3BsYXk6aW5saW5lLWJsb2NrOyI+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1iYWRnZSI+PGRpdiBjbGFzcz0ibWV0cmljLWRvdCIgc3R5bGU9ImJhY2tncm91bmQ6IzIyYzU1ZTsiPjwvZGl2Pum7nuaTiuaVuCA8c3BhbiBzdHlsZT0iY29sb3I6IzliYTNiODtmb250LXNpemU6MTBweDttYXJnaW4tbGVmdDoycHg7Ij7ilr48L3NwYW4+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1kcm9wZG93biI+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ibWV0cmljLW9wdGlvbiBzZWxlY3RlZCI+PGRpdiBjbGFzcz0ibWV0cmljLWRvdCIgc3R5bGU9ImJhY2tncm91bmQ6IzIyYzU1ZTsiPjwvZGl2Pum7nuaTiuaVuDwvZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1vcHRpb24iPjxkaXYgY2xhc3M9Im1ldHJpYy1kb3QiIHN0eWxlPSJiYWNrZ3JvdW5kOiM2YjcyODA7Ij48L2Rpdj7oqILllq7mlbg8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJtZXRyaWMtb3B0aW9uIj48ZGl2IGNsYXNzPSJtZXRyaWMtZG90IiBzdHlsZT0iYmFja2dyb3VuZDojNmI3MjgwOyI+PC9kaXY+6KiC5Zau6YeR6aGNPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ibWV0cmljLW9wdGlvbiI+PGRpdiBjbGFzcz0ibWV0cmljLWRvdCIgc3R5bGU9ImJhY2tncm91bmQ6IzZiNzI4MDsiPjwvZGl2PumgkOS8sOWIhua9pDwvZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1vcHRpb24iPjxkaXYgY2xhc3M9Im1ldHJpYy1kb3QiIHN0eWxlPSJiYWNrZ3JvdW5kOiM2YjcyODA7Ij48L2Rpdj7lj5bmtojoqILllq7mlbg8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJtZXRyaWMtb3B0aW9uIj48ZGl2IGNsYXNzPSJtZXRyaWMtZG90IiBzdHlsZT0iYmFja2dyb3VuZDojNmI3MjgwOyI+PC9kaXY+6L2J5o+b546HIDxzcGFuIHN0eWxlPSJmb250LXNpemU6MTBweDtjb2xvcjojOWJhM2I4OyI+6KiI566X5YC8PC9zcGFuPjwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1zZWwiPgogICAgICAgICAgPHNwYW4+5oyH5qiZMu+8mjwvc3Bhbj4KICAgICAgICAgIDxkaXYgc3R5bGU9InBvc2l0aW9uOnJlbGF0aXZlO2Rpc3BsYXk6aW5saW5lLWJsb2NrOyI+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1iYWRnZSI+PGRpdiBjbGFzcz0ibWV0cmljLWRvdCIgc3R5bGU9ImJhY2tncm91bmQ6IzdjM2FlZDsiPjwvZGl2PumgkOS8sOWIhua9pCA8c3BhbiBzdHlsZT0iY29sb3I6IzliYTNiODtmb250LXNpemU6MTBweDttYXJnaW4tbGVmdDoycHg7Ij7ilr48L3NwYW4+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1kcm9wZG93biI+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ibWV0cmljLW9wdGlvbiI+PGRpdiBjbGFzcz0ibWV0cmljLWRvdCIgc3R5bGU9ImJhY2tncm91bmQ6IzZiNzI4MDsiPjwvZGl2Pum7nuaTiuaVuDwvZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1vcHRpb24iPjxkaXYgY2xhc3M9Im1ldHJpYy1kb3QiIHN0eWxlPSJiYWNrZ3JvdW5kOiM2YjcyODA7Ij48L2Rpdj7oqILllq7mlbg8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJtZXRyaWMtb3B0aW9uIj48ZGl2IGNsYXNzPSJtZXRyaWMtZG90IiBzdHlsZT0iYmFja2dyb3VuZDojNmI3MjgwOyI+PC9kaXY+6KiC5Zau6YeR6aGNPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ibWV0cmljLW9wdGlvbiBzZWxlY3RlZCI+PGRpdiBjbGFzcz0ibWV0cmljLWRvdCIgc3R5bGU9ImJhY2tncm91bmQ6IzdjM2FlZDsiPjwvZGl2PumgkOS8sOWIhua9pDwvZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3M9Im1ldHJpYy1vcHRpb24iPjxkaXYgY2xhc3M9Im1ldHJpYy1kb3QiIHN0eWxlPSJiYWNrZ3JvdW5kOiM2YjcyODA7Ij48L2Rpdj7lj5bmtojoqILllq7mlbg8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJtZXRyaWMtb3B0aW9uIj48ZGl2IGNsYXNzPSJtZXRyaWMtZG90IiBzdHlsZT0iYmFja2dyb3VuZDojNmI3MjgwOyI+PC9kaXY+6L2J5o+b546HIDxzcGFuIHN0eWxlPSJmb250LXNpemU6MTBweDtjb2xvcjojOWJhM2I4OyI+6KiI566X5YC8PC9zcGFuPjwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgoKICAgIDwhLS0g5oqY57ea5ZyWIC0tPgogICAgPGRpdiBjbGFzcz0iY2hhcnQtd3JhcCI+CiAgICAgIDxzdmcgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDExMDAgMjE1IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgICAgIDwhLS0gZ3JpZCAtLT4KICAgICAgICA8bGluZSB4MT0iNjAiIHkxPSIxMCIgIHgyPSIxMDYwIiB5Mj0iMTAiICBzdHJva2U9IiNmMGYyZjUiIHN0cm9rZS13aWR0aD0iMSIvPgogICAgICAgIDxsaW5lIHgxPSI2MCIgeTE9IjUyIiAgeDI9IjEwNjAiIHkyPSI1MiIgIHN0cm9rZT0iI2YwZjJmNSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgICAgICAgPGxpbmUgeDE9IjYwIiB5MT0iOTQiICB4Mj0iMTA2MCIgeTI9Ijk0IiAgc3Ryb2tlPSIjZjBmMmY1IiBzdHJva2Utd2lkdGg9IjEiLz4KICAgICAgICA8bGluZSB4MT0iNjAiIHkxPSIxMzYiIHgyPSIxMDYwIiB5Mj0iMTM2IiBzdHJva2U9IiNmMGYyZjUiIHN0cm9rZS13aWR0aD0iMSIvPgogICAgICAgIDxsaW5lIHgxPSI2MCIgeTE9IjE3OCIgeDI9IjEwNjAiIHkyPSIxNzgiIHN0cm9rZT0iI2U0ZTdlZiIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgICAgICAgPCEtLSBsZWZ0IFkgbGFiZWxzICjpu57mk4rmlbgpIC0tPgogICAgICAgIDx0ZXh0IHg9IjU1IiB5PSIxNCIgIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM5YmEzYjgiIHRleHQtYW5jaG9yPSJlbmQiPjEyLDAwMDwvdGV4dD4KICAgICAgICA8dGV4dCB4PSI1NSIgeT0iNTYiICBmb250LXNpemU9IjEwIiBmaWxsPSIjOWJhM2I4IiB0ZXh0LWFuY2hvcj0iZW5kIj45LDAwMDwvdGV4dD4KICAgICAgICA8dGV4dCB4PSI1NSIgeT0iOTgiICBmb250LXNpemU9IjEwIiBmaWxsPSIjOWJhM2I4IiB0ZXh0LWFuY2hvcj0iZW5kIj42LDAwMDwvdGV4dD4KICAgICAgICA8dGV4dCB4PSI1NSIgeT0iMTQwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjOWJhM2I4IiB0ZXh0LWFuY2hvcj0iZW5kIj4zLDAwMDwvdGV4dD4KICAgICAgICA8dGV4dCB4PSI1NSIgeT0iMTgyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjOWJhM2I4IiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PgogICAgICAgIDwhLS0gcmlnaHQgWSBsYWJlbHMgKOmgkOS8sOWIhua9pCkgLS0+CiAgICAgICAgPHRleHQgeD0iMTA2NSIgeT0iMTQiICBmb250LXNpemU9IjEwIiBmaWxsPSIjOWJhM2I4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjQsMDAwPC90ZXh0PgogICAgICAgIDx0ZXh0IHg9IjEwNjUiIHk9IjU2IiAgZm9udC1zaXplPSIxMCIgZmlsbD0iIzliYTNiOCIgdGV4dC1hbmNob3I9InN0YXJ0Ij4zLDAwMDwvdGV4dD4KICAgICAgICA8dGV4dCB4PSIxMDY1IiB5PSI5OCIgIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM5YmEzYjgiIHRleHQtYW5jaG9yPSJzdGFydCI+MiwwMDA8L3RleHQ+CiAgICAgICAgPHRleHQgeD0iMTA2NSIgeT0iMTQwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjOWJhM2I4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjEsMDAwPC90ZXh0PgogICAgICAgIDx0ZXh0IHg9IjEwNjUiIHk9IjE4MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzliYTNiOCIgdGV4dC1hbmNob3I9InN0YXJ0Ij4wPC90ZXh0PgogICAgICAgIDwhLS0gWCBsYWJlbHMgLS0+CiAgICAgICAgPHRleHQgeD0iOTAiICB5PSIyMDAiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM5YmEzYjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA3LTAxPC90ZXh0PgogICAgICAgIDx0ZXh0IHg9IjIxNSIgeT0iMjAwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjOWJhM2I4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wNy0wNjwvdGV4dD4KICAgICAgICA8dGV4dCB4PSIzNDUiIHk9IjIwMCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzliYTNiOCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDctMTE8L3RleHQ+CiAgICAgICAgPHRleHQgeD0iNDc1IiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM5YmEzYjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA3LTE2PC90ZXh0PgogICAgICAgIDx0ZXh0IHg9IjYwNSIgeT0iMjAwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjOWJhM2I4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wNy0yMTwvdGV4dD4KICAgICAgICA8dGV4dCB4PSI3MzUiIHk9IjIwMCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzliYTNiOCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDctMjY8L3RleHQ+CiAgICAgICAgPHRleHQgeD0iODY1IiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM5YmEzYjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA3LTMxPC90ZXh0PgogICAgICAgIDwhLS0g6bue5pOK5pW4IGFyZWEgLS0+CiAgICAgICAgPHBvbHlnb24gZmlsbD0iIzIyYzU1ZSIgZmlsbC1vcGFjaXR5PSIwLjA3IgogICAgICAgICAgcG9pbnRzPSI5MCwxNzggOTAsMTY4IDE1MCwxNjIgMjE1LDE1OCAyODAsMTQ4IDM0NSwxMjggNDEwLDE1MCA0NzUsMTY4IDU0MCwxNTUgNjA1LDE2NCA2NzAsMTQwIDczNSwxMTggODAwLDkyIDg2NSw3OCA4NjUsMTc4Ii8+CiAgICAgICAgPCEtLSDpu57mk4rmlbggbGluZSAtLT4KICAgICAgICA8cG9seWxpbmUgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJjNTVlIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKICAgICAgICAgIHBvaW50cz0iOTAsMTY4IDE1MCwxNjIgMjE1LDE1OCAyODAsMTQ4IDM0NSwxMjggNDEwLDE1MCA0NzUsMTY4IDU0MCwxNTUgNjA1LDE2NCA2NzAsMTQwIDczNSwxMTggODAwLDkyIDg2NSw3OCIvPgogICAgICAgIDwhLS0g6aCQ5Lyw5YiG5r2kIGFyZWEgLS0+CiAgICAgICAgPHBvbHlnb24gZmlsbD0iIzdjM2FlZCIgZmlsbC1vcGFjaXR5PSIwLjA1IgogICAgICAgICAgcG9pbnRzPSI5MCwxNzggOTAsMTg1IDE1MCwxNzggMjE1LDE2OCAyODAsMTQ4IDM0NSw4OCA0MTAsMTEyIDQ3NSwxNDAgNTQwLDEwMiA2MDUsMTI1IDY3MCw5MiA3MzUsNzIgODAwLDU2IDg2NSw0NCA4NjUsMTc4Ii8+CiAgICAgICAgPCEtLSDphJDkvLDliIbmvaQgbGluZSAtLT4KICAgICAgICA8cG9seWxpbmUgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIKICAgICAgICAgIHBvaW50cz0iOTAsMTg1IDE1MCwxNzggMjE1LDE2OCAyODAsMTQ4IDM0NSw4OCA0MTAsMTEyIDQ3NSwxNDAgNTQwLDEwMiA2MDUsMTI1IDY3MCw5MiA3MzUsNzIgODAwLDU2IDg2NSw0NCIvPgogICAgICAgIDwhLS0gZG90cyBncmVlbiAtLT4KICAgICAgICA8Y2lyY2xlIGN4PSI5MCIgIGN5PSIxNjgiIHI9IjMuNSIgZmlsbD0iIzIyYzU1ZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgICA8Y2lyY2xlIGN4PSIzNDUiIGN5PSIxMjgiIHI9IjMuNSIgZmlsbD0iIzIyYzU1ZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI2MDUiIGN5PSIxNjQiIHI9IjMuNSIgZmlsbD0iIzIyYzU1ZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgICA8Y2lyY2xlIGN4PSI4NjUiIGN5PSI3OCIgIHI9IjMuNSIgZmlsbD0iIzIyYzU1ZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgICA8IS0tIGRvdHMgcHVycGxlIC0tPgogICAgICAgIDxjaXJjbGUgY3g9IjkwIiAgY3k9IjE4NSIgcj0iMy41IiBmaWxsPSIjN2MzYWVkIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICAgIDxjaXJjbGUgY3g9IjM0NSIgY3k9Ijg4IiAgcj0iMy41IiBmaWxsPSIjN2MzYWVkIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICAgIDxjaXJjbGUgY3g9IjYwNSIgY3k9IjEyNSIgcj0iMy41IiBmaWxsPSIjN2MzYWVkIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICAgIDxjaXJjbGUgY3g9Ijg2NSIgY3k9IjQ0IiAgcj0iMy41IiBmaWxsPSIjN2MzYWVkIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICA8L3N2Zz4KICAgIDwvZGl2PgogIDwvZGl2PgoKICA8IS0tIOKVkOKVkOKVkOKVkCDkuIDoiKzloLHooagg4oCUIFN1YklEIOe4vuaViCDilZDilZDilZDilZAgLS0+CiAgPGRpdiBjbGFzcz0iY2FyZCI+CgogICAgPGRpdiBjbGFzcz0ic2VjdGlvbi10aXRsZSI+5LiA6Iis5aCx6KGoIOKAlCBTdWJJRCDpoLvpgZPnuL7mlYg8L2Rpdj4KICAgIDxkaXYgc3R5bGU9ImRpc3BsYXk6ZmxleDtmbGV4LXdyYXA6d3JhcDtnYXA6NnB4O21hcmdpbi1ib3R0b206MTRweDsiPgogICAgICA8c3BhbiBjbGFzcz0iZ2V0LWJhZGdlIj5HRVQ8L3NwYW4+PHNwYW4gY2xhc3M9ImFwaS10YWciPi9yZXBvcnRzL2NsaWNrczwvc3Bhbj4KICAgICAgPHNwYW4gY2xhc3M9ImdldC1iYWRnZSI+R0VUPC9zcGFuPjxzcGFuIGNsYXNzPSJhcGktdGFnIj4vcmVwb3J0cy9vcmRlcnM8L3NwYW4+CiAgICAgIDxzcGFuIGNsYXNzPSJnZXQtYmFkZ2UiPkdFVDwvc3Bhbj48c3BhbiBjbGFzcz0iYXBpLXRhZyI+L3JlcG9ydHMvY2FuY2Vsczwvc3Bhbj4KICAgICAgPHNwYW4gY2xhc3M9ImdldC1iYWRnZSI+R0VUPC9zcGFuPjxzcGFuIGNsYXNzPSJhcGktdGFnIj4vcmVwb3J0cy9jb21taXNzaW9uPC9zcGFuPgogICAgICA8c3BhbiBjbGFzcz0iZGF0ZS1saW1pdC10YWciPuWWruasoeafpeipoiDiiaQgMzAg5aSpPC9zcGFuPgogICAgPC9kaXY+CgogICAgPGRpdiBjbGFzcz0idGFibGUtd3JhcCI+CiAgICAgIDx0YWJsZT4KICAgICAgICA8dGhlYWQ+CiAgICAgICAgICA8dHI+CiAgICAgICAgICAgIDx0aD5TdWIgSUQ8L3RoPgogICAgICAgICAgICA8dGggY2xhc3M9Im51bSI+6bue5pOK5pW4PC90aD4KICAgICAgICAgICAgPHRoIGNsYXNzPSJudW0iPuioguWWruaVuDwvdGg+CiAgICAgICAgICAgIDx0aCBjbGFzcz0ibnVtIj7oqILllq7ph5HpoY08L3RoPgogICAgICAgICAgICA8dGggY2xhc3M9Im51bSI+5Y+W5raI6KiC5Zau5pW4PC90aD4KICAgICAgICAgICAgPHRoIGNsYXNzPSJudW0iPumgkOS8sOWIhua9pDwvdGg+CiAgICAgICAgICAgIDx0aCBjbGFzcz0ibnVtIj7ovYnmj5vnjocgKjwvdGg+CiAgICAgICAgICA8L3RyPgogICAgICAgIDwvdGhlYWQ+CiAgICAgICAgPHRib2R5PgogICAgICAgICAgPHRyPgogICAgICAgICAgICA8dGQ+PHN0cm9uZz50bmwtMDAxPC9zdHJvbmc+PC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjMyLDQwMDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4xLDEyMDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4kNDk4LDYwMDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4xMjg8L3RkPgogICAgICAgICAgICA8dGQgY2xhc3M9Im51bSI+PHN0cm9uZz4kMTQsOTU4PC9zdHJvbmc+PC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iIHN0eWxlPSJjb2xvcjojYjQ1MzA5OyI+My40NiU8L3RkPgogICAgICAgICAgPC90cj4KICAgICAgICAgIDx0cj4KICAgICAgICAgICAgPHRkPjxzdHJvbmc+dG5sLTAwMjwvc3Ryb25nPjwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4yNCw2MDA8L3RkPgogICAgICAgICAgICA8dGQgY2xhc3M9Im51bSI+ODMwPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPiQzODEsMjAwPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjk1PC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjxzdHJvbmc+JDExLDQzNjwvc3Ryb25nPjwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIiBzdHlsZT0iY29sb3I6I2I0NTMwOTsiPjMuMzclPC90ZD4KICAgICAgICAgIDwvdHI+CiAgICAgICAgICA8dHI+CiAgICAgICAgICAgIDx0ZD48c3Ryb25nPnRubC0wMDM8L3N0cm9uZz48L3RkPgogICAgICAgICAgICA8dGQgY2xhc3M9Im51bSI+MTgsMjAwPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjU5MDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4kMjc0LDgwMDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj42NzwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj48c3Ryb25nPiQ4LDI0NDwvc3Ryb25nPjwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIiBzdHlsZT0iY29sb3I6I2I0NTMwOTsiPjMuMjQlPC90ZD4KICAgICAgICAgIDwvdHI+CiAgICAgICAgICA8dHI+CiAgICAgICAgICAgIDx0ZD48c3Ryb25nPnRubC0wMDQ8L3N0cm9uZz48L3RkPgogICAgICAgICAgICA8dGQgY2xhc3M9Im51bSI+MTQsMzAwPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjQyMDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4kMTk4LDQwMDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj41MjwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj48c3Ryb25nPiQ1LDk1Mjwvc3Ryb25nPjwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIiBzdHlsZT0iY29sb3I6I2I0NTMwOTsiPjIuOTQlPC90ZD4KICAgICAgICAgIDwvdHI+CiAgICAgICAgICA8dHI+CiAgICAgICAgICAgIDx0ZD48c3Ryb25nPnRubC0wMDU8L3N0cm9uZz48L3RkPgogICAgICAgICAgICA8dGQgY2xhc3M9Im51bSI+OCwwMjA8L3RkPgogICAgICAgICAgICA8dGQgY2xhc3M9Im51bSI+MzI0PC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPiQxMzEsMDAwPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjgxPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjxzdHJvbmc+JDMsOTMwPC9zdHJvbmc+PC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iIHN0eWxlPSJjb2xvcjojYjQ1MzA5OyI+NC4wNCU8L3RkPgogICAgICAgICAgPC90cj4KICAgICAgICA8L3Rib2R5PgogICAgICAgIDx0Zm9vdD4KICAgICAgICAgIDx0cj4KICAgICAgICAgICAgPHRkIHN0eWxlPSJjb2xvcjojNmI3MjgwO2ZvbnQtc2l6ZToxMXB4OyI+5ZCI6KiIPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjk3LDUyMDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4zLDI4NDwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4kMSwyODQsMDAwPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iPjQyMzwvdGQ+CiAgICAgICAgICAgIDx0ZCBjbGFzcz0ibnVtIj4kMzgsNTIwPC90ZD4KICAgICAgICAgICAgPHRkIGNsYXNzPSJudW0iIHN0eWxlPSJjb2xvcjojYjQ1MzA5OyI+My4zNyU8L3RkPgogICAgICAgICAgPC90cj4KICAgICAgICA8L3Rmb290PgogICAgICA8L3RhYmxlPgogICAgPC9kaXY+CiAgICA8ZGl2IHN0eWxlPSJtYXJnaW4tdG9wOjhweDtmb250LXNpemU6MTFweDtjb2xvcjojOWJhM2I4OyI+KiDovYnmj5vnjocgPSDoqILllq7mlbggw7cg6bue5pOK5pW477yI5YmN56uv6KiI566X77yJPC9kaXY+CiAgPC9kaXY+CgoKPC9kaXY+Cgo8ZGl2IGNsYXNzPSJ3Zi10YWciPldpcmVmcmFtZSDigJQgUGhhc2UgMyBNVlA8L2Rpdj4KPC9ib2R5Pgo8L2h0bWw+Cg==
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>酷澎廣告分潤 Dashboard — Phase 3 Wireframe</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, 'Noto Sans TC', 'Segoe UI', sans-serif; background: #f5f6fa; color: #1a1a2e; font-size: 14px; }
+
+  /* ─── Header ─── */
+  .header {
+    background: #fff;
+    border-bottom: 1px solid #e4e7ef;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    height: 52px;
+    gap: 14px;
+  }
+  .logo { background: #e63950; color: #fff; font-weight: 800; font-size: 12px; padding: 4px 10px; border-radius: 4px; letter-spacing: 1px; }
+  .header-title { font-size: 15px; font-weight: 700; }
+  .header-sep { width: 1px; height: 18px; background: #e4e7ef; }
+  .header-sub { font-size: 12px; color: #9ba3b8; }
+  .adx-badge {
+    margin-left: auto;
+    background: #fef3c7; color: #92400e;
+    font-size: 11px; font-weight: 700;
+    padding: 3px 10px; border-radius: 20px;
+    border: 1px solid #fde68a;
+    display: flex; align-items: center; gap: 5px;
+  }
+  .adx-badge::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #f59e0b; }
+
+  /* ─── Control Bar ─── */
+  .control-bar {
+    background: #fff;
+    border-bottom: 2px solid #e4e7ef;
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .ctrl-group { display: flex; align-items: center; gap: 6px; }
+  .ctrl-label { font-size: 12px; color: #6b7280; white-space: nowrap; }
+  .ctrl-select, .ctrl-input {
+    border: 1px solid #d1d5db; border-radius: 6px;
+    padding: 6px 10px; font-size: 13px;
+    background: #fff; color: #374151; cursor: pointer; height: 32px;
+  }
+  .ctrl-date-hint {
+    font-size: 11px; color: #6b7280;
+    background: #f3f4f6; border-radius: 4px; padding: 2px 7px; white-space: nowrap;
+  }
+  .ctrl-sep { width: 1px; height: 22px; background: #e4e7ef; flex-shrink: 0; }
+  .btn { border: none; border-radius: 6px; padding: 0 16px; font-size: 13px; font-weight: 600; cursor: pointer; height: 32px; white-space: nowrap; }
+  .btn-primary { background: #e63950; color: #fff; }
+  .btn-ghost { background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; display: flex; align-items: center; gap: 5px; }
+  .spacer { flex: 1; }
+
+  /* ─── Main ─── */
+  .main { padding: 20px 24px; display: flex; flex-direction: column; gap: 18px; }
+
+  /* ─── Card ─── */
+  .card { background: #fff; border-radius: 10px; border: 1px solid #e4e7ef; padding: 20px; }
+  .card-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 16px; }
+  .card-title { font-size: 17px; font-weight: 800; color: #111; }
+  .card-meta { font-size: 12px; color: #9ba3b8; }
+
+  /* ─── Section divider inside card ─── */
+  .section-title { font-size: 13px; font-weight: 700; color: #374151; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .api-tag { font-size: 10px; color: #6b7280; background: #f3f4f6; border-radius: 4px; padding: 2px 7px; font-weight: 400; }
+  .date-limit-tag { font-size: 10px; background: #fef3c7; color: #92400e; border-radius: 4px; padding: 2px 7px; font-weight: 600; }
+  .get-badge { font-size: 10px; background: #dcfce7; color: #166534; border-radius: 4px; padding: 2px 6px; font-weight: 700; letter-spacing: 0.3px; }
+
+  /* ─── KPI Strip ─── */
+  .kpi-strip { display: flex; border: 1px solid #e4e7ef; border-radius: 8px; overflow: hidden; margin-bottom: 18px; }
+  .kpi-item { flex: 1; padding: 14px 16px; border-right: 1px solid #e4e7ef; }
+  .kpi-item:last-child { border-right: none; }
+  .kpi-label { font-size: 12px; color: #6b7280; margin-bottom: 5px; }
+  .kpi-value { font-size: 22px; font-weight: 700; color: #111; }
+  .kpi-src   { font-size: 10px; color: #c4c9d4; margin-top: 3px; }
+  .kpi-calc  { font-size: 10px; color: #f59e0b; margin-top: 3px; }
+
+  /* ─── Day/Month tabs ─── */
+  .period-tabs { display: flex; border-bottom: 1px solid #e4e7ef; margin-bottom: 14px; }
+  .ptab { padding: 7px 18px; font-size: 13px; font-weight: 500; color: #6b7280; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .ptab.active { color: #1a1a2e; border-bottom-color: #1a1a2e; font-weight: 700; }
+
+  /* ─── Chart ─── */
+  .chart-controls { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .legend { display: flex; gap: 14px; }
+  .legend-item { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #374151; }
+  .legend-line { width: 20px; height: 2.5px; border-radius: 2px; }
+  .metric-sels { display: flex; gap: 8px; }
+  .metric-sel { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #6b7280; }
+  .metric-badge { display: flex; align-items: center; gap: 5px; border: 1px solid #d1d5db; border-radius: 6px; padding: 3px 9px; font-size: 12px; font-weight: 500; cursor: pointer; background: #fafafa; color: #374151; }
+  .metric-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .metric-dropdown {
+    display: none;
+    position: absolute; top: calc(100% + 4px); right: 0;
+    background: #fff; border: 1px solid #e4e7ef; border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    min-width: 150px; z-index: 100; overflow: hidden;
+  }
+  div:hover > .metric-dropdown { display: block; }
+  .metric-option {
+    display: flex; align-items: center; gap: 8px;
+    padding: 8px 12px; font-size: 12px; color: #374151; cursor: pointer;
+  }
+  .metric-option:hover { background: #f5f6fa; }
+  .metric-option.selected { background: #eff6ff; color: #1e40af; font-weight: 600; }
+  .chart-wrap { position: relative; height: 220px; }
+
+  /* ─── H-rule ─── */
+  .hr { border: none; border-top: 1px solid #f0f2f5; margin: 20px 0; }
+
+  /* ─── Table ─── */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  thead tr { border-bottom: 2px solid #f0f2f5; }
+  th { text-align: left; padding: 9px 12px; font-size: 11px; color: #6b7280; font-weight: 600; white-space: nowrap; background: #fafafa; }
+  th.num { text-align: right; }
+  td { padding: 9px 12px; color: #374151; border-bottom: 1px solid #f5f6fa; white-space: nowrap; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: #fafbff; }
+  tfoot td { background: #f9fafb; font-weight: 700; padding: 9px 12px; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  .tag-blue  { background: #dbeafe; color: #1e40af; }
+  .tag-green { background: #dcfce7; color: #166534; }
+  .tag-gray  { background: #f3f4f6; color: #6b7280; }
+
+  /* ─── Note ─── */
+  .note { font-size: 11px; color: #92400e; background: #fffbeb; border: 1px dashed #f59e0b; border-radius: 6px; padding: 5px 11px; display: inline-flex; align-items: center; gap: 5px; }
+
+  /* ─── Watermark ─── */
+  .wf-tag { position: fixed; bottom: 12px; right: 16px; background: rgba(0,0,0,0.5); color: #fff; font-size: 11px; padding: 3px 10px; border-radius: 20px; pointer-events: none; }
+</style>
+</head>
+<body>
+
+<!-- ── Header ── -->
+<div class="header">
+  <div class="logo">酷澎</div>
+  <div class="header-title">廣告分潤 Dashboard</div>
+  <div class="header-sep"></div>
+  <div class="header-sub">TNL × Coupang Partners — Phase 3</div>
+  <div class="adx-badge">來源過濾：subParam.adx</div>
+</div>
+
+<!-- ── Control Bar ── -->
+<div class="control-bar">
+
+  <!-- 時間範圍 -->
+  <div class="ctrl-group">
+    <span class="ctrl-label">時間範圍</span>
+    <input class="ctrl-input" type="text" value="2026.07.01" style="width:106px"/>
+    <span style="color:#9ba3b8;font-size:12px;">—</span>
+    <input class="ctrl-input" type="text" value="2026.07.31" style="width:106px"/>
+    <span class="ctrl-date-hint">單次查詢 ≤ 30 天</span>
+  </div>
+
+  <div class="ctrl-sep"></div>
+
+  <!-- Sub ID -->
+  <div class="ctrl-group">
+    <span class="ctrl-label">Sub id</span>
+    <select class="ctrl-select" style="width:130px">
+      <option>預設（全部）</option>
+      <option>tnl-001</option>
+      <option>tnl-002</option>
+    </select>
+  </div>
+
+  <div class="ctrl-sep"></div>
+
+  <!-- cmid -->
+  <div class="ctrl-group">
+    <span class="ctrl-label">cmid</span>
+    <select class="ctrl-select" style="width:120px">
+      <option>全部</option>
+      <option>cm-001</option>
+      <option>cm-002</option>
+    </select>
+  </div>
+
+  <!-- mmid -->
+  <div class="ctrl-group">
+    <span class="ctrl-label">mmid</span>
+    <select class="ctrl-select" style="width:120px">
+      <option>全部</option>
+      <option>mm-001</option>
+      <option>mm-002</option>
+    </select>
+  </div>
+
+  <button class="btn btn-primary">查詢</button>
+
+  <div class="spacer"></div>
+
+  <button class="btn btn-ghost">
+    <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M8 2v8M5 7l3 3 3-3M2 11v2a1 1 0 001 1h10a1 1 0 001-1v-2"/>
+    </svg>
+    下載 CSV
+  </button>
+
+</div>
+
+<!-- ── Main ── -->
+<div class="main">
+
+  <!-- ════ 整體趨勢 ════ -->
+  <div class="card">
+    <div class="card-head">
+      <div>
+        <span class="card-title">整體趨勢</span>
+        <span style="font-size:13px;color:#9ba3b8;margin-left:8px;">全天資料在下午4點左右反映。</span>
+      </div>
+      <span class="card-meta">最後更新：2026/08/03　Sub id：預設（全部）　cmid：全部　mmid：全部</span>
+    </div>
+    <!-- API badges -->
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+      <span class="get-badge">GET</span><span class="api-tag">/reports/clicks</span>
+      <span class="get-badge">GET</span><span class="api-tag">/reports/orders</span>
+      <span class="get-badge">GET</span><span class="api-tag">/reports/cancels</span>
+      <span class="get-badge">GET</span><span class="api-tag">/reports/commission</span>
+      <span class="date-limit-tag">單次查詢 ≤ 30 天</span>
+    </div>
+
+    <!-- 每日 / 每月 tab -->
+    <div class="period-tabs">
+      <div class="ptab active">每日趨勢</div>
+      <div class="ptab">每月趨勢</div>
+    </div>
+
+    <!-- KPI Strip -->
+    <div class="kpi-strip">
+      <div class="kpi-item">
+        <div class="kpi-label">點擊數</div>
+        <div class="kpi-value">97,520</div>
+        <div class="kpi-src">clicks</div>
+      </div>
+      <div class="kpi-item">
+        <div class="kpi-label">訂單數</div>
+        <div class="kpi-value">3,284</div>
+        <div class="kpi-src">order</div>
+      </div>
+      <div class="kpi-item">
+        <div class="kpi-label">訂單金額</div>
+        <div class="kpi-value">$1,284,000</div>
+        <div class="kpi-src">gmv</div>
+      </div>
+      <div class="kpi-item">
+        <div class="kpi-label">預估分潤</div>
+        <div class="kpi-value">$38,520</div>
+        <div class="kpi-src">commission</div>
+      </div>
+      <div class="kpi-item">
+        <div class="kpi-label">取消訂單數</div>
+        <div class="kpi-value">423</div>
+        <div class="kpi-src">cancel</div>
+      </div>
+      <div class="kpi-item" style="background:#fffbeb;">
+        <div class="kpi-label">轉換率</div>
+        <div class="kpi-value" style="color:#b45309;">3.37%</div>
+        <div class="kpi-calc">訂單數 ÷ 點擊數（計算值）</div>
+      </div>
+    </div>
+
+    <!-- 圖表控制 -->
+    <div class="chart-controls">
+      <div class="legend">
+        <div class="legend-item"><div class="legend-line" style="background:#22c55e;"></div>點擊數</div>
+        <div class="legend-item"><div class="legend-line" style="background:#7c3aed;"></div>預估分潤</div>
+      </div>
+      <div class="metric-sels">
+        <div class="metric-sel">
+          <span>指標1：</span>
+          <div style="position:relative;display:inline-block;">
+            <div class="metric-badge"><div class="metric-dot" style="background:#22c55e;"></div>點擊數 <span style="color:#9ba3b8;font-size:10px;margin-left:2px;">▾</span></div>
+            <div class="metric-dropdown">
+              <div class="metric-option selected"><div class="metric-dot" style="background:#22c55e;"></div>點擊數</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>訂單數</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>訂單金額</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>預估分潤</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>取消訂單數</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>轉換率 <span style="font-size:10px;color:#9ba3b8;">計算值</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="metric-sel">
+          <span>指標2：</span>
+          <div style="position:relative;display:inline-block;">
+            <div class="metric-badge"><div class="metric-dot" style="background:#7c3aed;"></div>預估分潤 <span style="color:#9ba3b8;font-size:10px;margin-left:2px;">▾</span></div>
+            <div class="metric-dropdown">
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>點擊數</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>訂單數</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>訂單金額</div>
+              <div class="metric-option selected"><div class="metric-dot" style="background:#7c3aed;"></div>預估分潤</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>取消訂單數</div>
+              <div class="metric-option"><div class="metric-dot" style="background:#6b7280;"></div>轉換率 <span style="font-size:10px;color:#9ba3b8;">計算值</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 折線圖 -->
+    <div class="chart-wrap">
+      <svg width="100%" height="100%" viewBox="0 0 1100 215" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <!-- grid -->
+        <line x1="60" y1="10"  x2="1060" y2="10"  stroke="#f0f2f5" stroke-width="1"/>
+        <line x1="60" y1="52"  x2="1060" y2="52"  stroke="#f0f2f5" stroke-width="1"/>
+        <line x1="60" y1="94"  x2="1060" y2="94"  stroke="#f0f2f5" stroke-width="1"/>
+        <line x1="60" y1="136" x2="1060" y2="136" stroke="#f0f2f5" stroke-width="1"/>
+        <line x1="60" y1="178" x2="1060" y2="178" stroke="#e4e7ef" stroke-width="1"/>
+        <!-- left Y labels (點擊數) -->
+        <text x="55" y="14"  font-size="10" fill="#9ba3b8" text-anchor="end">12,000</text>
+        <text x="55" y="56"  font-size="10" fill="#9ba3b8" text-anchor="end">9,000</text>
+        <text x="55" y="98"  font-size="10" fill="#9ba3b8" text-anchor="end">6,000</text>
+        <text x="55" y="140" font-size="10" fill="#9ba3b8" text-anchor="end">3,000</text>
+        <text x="55" y="182" font-size="10" fill="#9ba3b8" text-anchor="end">0</text>
+        <!-- right Y labels (預估分潤) -->
+        <text x="1065" y="14"  font-size="10" fill="#9ba3b8" text-anchor="start">4,000</text>
+        <text x="1065" y="56"  font-size="10" fill="#9ba3b8" text-anchor="start">3,000</text>
+        <text x="1065" y="98"  font-size="10" fill="#9ba3b8" text-anchor="start">2,000</text>
+        <text x="1065" y="140" font-size="10" fill="#9ba3b8" text-anchor="start">1,000</text>
+        <text x="1065" y="182" font-size="10" fill="#9ba3b8" text-anchor="start">0</text>
+        <!-- X labels -->
+        <text x="90"  y="200" font-size="10" fill="#9ba3b8" text-anchor="middle">07-01</text>
+        <text x="215" y="200" font-size="10" fill="#9ba3b8" text-anchor="middle">07-06</text>
+        <text x="345" y="200" font-size="10" fill="#9ba3b8" text-anchor="middle">07-11</text>
+        <text x="475" y="200" font-size="10" fill="#9ba3b8" text-anchor="middle">07-16</text>
+        <text x="605" y="200" font-size="10" fill="#9ba3b8" text-anchor="middle">07-21</text>
+        <text x="735" y="200" font-size="10" fill="#9ba3b8" text-anchor="middle">07-26</text>
+        <text x="865" y="200" font-size="10" fill="#9ba3b8" text-anchor="middle">07-31</text>
+        <!-- 點擊數 area -->
+        <polygon fill="#22c55e" fill-opacity="0.07"
+          points="90,178 90,168 150,162 215,158 280,148 345,128 410,150 475,168 540,155 605,164 670,140 735,118 800,92 865,78 865,178"/>
+        <!-- 點擊數 line -->
+        <polyline fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="round"
+          points="90,168 150,162 215,158 280,148 345,128 410,150 475,168 540,155 605,164 670,140 735,118 800,92 865,78"/>
+        <!-- 預估分潤 area -->
+        <polygon fill="#7c3aed" fill-opacity="0.05"
+          points="90,178 90,185 150,178 215,168 280,148 345,88 410,112 475,140 540,102 605,125 670,92 735,72 800,56 865,44 865,178"/>
+        <!-- 預估分潤 line -->
+        <polyline fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round"
+          points="90,185 150,178 215,168 280,148 345,88 410,112 475,140 540,102 605,125 670,92 735,72 800,56 865,44"/>
+        <!-- dots green -->
+        <circle cx="90"  cy="168" r="3.5" fill="#22c55e" stroke="#fff" stroke-width="2"/>
+        <circle cx="345" cy="128" r="3.5" fill="#22c55e" stroke="#fff" stroke-width="2"/>
+        <circle cx="605" cy="164" r="3.5" fill="#22c55e" stroke="#fff" stroke-width="2"/>
+        <circle cx="865" cy="78"  r="3.5" fill="#22c55e" stroke="#fff" stroke-width="2"/>
+        <!-- dots purple -->
+        <circle cx="90"  cy="185" r="3.5" fill="#7c3aed" stroke="#fff" stroke-width="2"/>
+        <circle cx="345" cy="88"  r="3.5" fill="#7c3aed" stroke="#fff" stroke-width="2"/>
+        <circle cx="605" cy="125" r="3.5" fill="#7c3aed" stroke="#fff" stroke-width="2"/>
+        <circle cx="865" cy="44"  r="3.5" fill="#7c3aed" stroke="#fff" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ════ 一般報表 — SubID 績效 ════ -->
+  <div class="card">
+
+    <div class="section-title">一般報表 — SubID 頻道績效</div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+      <span class="get-badge">GET</span><span class="api-tag">/reports/clicks</span>
+      <span class="get-badge">GET</span><span class="api-tag">/reports/orders</span>
+      <span class="get-badge">GET</span><span class="api-tag">/reports/cancels</span>
+      <span class="get-badge">GET</span><span class="api-tag">/reports/commission</span>
+      <span class="date-limit-tag">單次查詢 ≤ 30 天</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Sub ID</th>
+            <th class="num">點擊數</th>
+            <th class="num">訂單數</th>
+            <th class="num">訂單金額</th>
+            <th class="num">取消訂單數</th>
+            <th class="num">預估分潤</th>
+            <th class="num">轉換率 *</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>tnl-001</strong></td>
+            <td class="num">32,400</td>
+            <td class="num">1,120</td>
+            <td class="num">$498,600</td>
+            <td class="num">128</td>
+            <td class="num"><strong>$14,958</strong></td>
+            <td class="num" style="color:#b45309;">3.46%</td>
+          </tr>
+          <tr>
+            <td><strong>tnl-002</strong></td>
+            <td class="num">24,600</td>
+            <td class="num">830</td>
+            <td class="num">$381,200</td>
+            <td class="num">95</td>
+            <td class="num"><strong>$11,436</strong></td>
+            <td class="num" style="color:#b45309;">3.37%</td>
+          </tr>
+          <tr>
+            <td><strong>tnl-003</strong></td>
+            <td class="num">18,200</td>
+            <td class="num">590</td>
+            <td class="num">$274,800</td>
+            <td class="num">67</td>
+            <td class="num"><strong>$8,244</strong></td>
+            <td class="num" style="color:#b45309;">3.24%</td>
+          </tr>
+          <tr>
+            <td><strong>tnl-004</strong></td>
+            <td class="num">14,300</td>
+            <td class="num">420</td>
+            <td class="num">$198,400</td>
+            <td class="num">52</td>
+            <td class="num"><strong>$5,952</strong></td>
+            <td class="num" style="color:#b45309;">2.94%</td>
+          </tr>
+          <tr>
+            <td><strong>tnl-005</strong></td>
+            <td class="num">8,020</td>
+            <td class="num">324</td>
+            <td class="num">$131,000</td>
+            <td class="num">81</td>
+            <td class="num"><strong>$3,930</strong></td>
+            <td class="num" style="color:#b45309;">4.04%</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td style="color:#6b7280;font-size:11px;">合計</td>
+            <td class="num">97,520</td>
+            <td class="num">3,284</td>
+            <td class="num">$1,284,000</td>
+            <td class="num">423</td>
+            <td class="num">$38,520</td>
+            <td class="num" style="color:#b45309;">3.37%</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <div style="margin-top:8px;font-size:11px;color:#9ba3b8;">* 轉換率 = 訂單數 ÷ 點擊數（前端計算）</div>
+  </div>
+
+
+</div>
+
+<div class="wf-tag">Wireframe — Phase 3 MVP</div>
+</body>
+</html>
